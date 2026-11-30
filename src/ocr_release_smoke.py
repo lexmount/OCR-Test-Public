@@ -2,5 +2,5 @@
 
 
 def smoke_case_name() -> str:
-    """Return the first snapshot's fixture label."""
-    return "ocr_snapshot_one"
+    """Return the second snapshot's fixture label."""
+    return "ocr_snapshot_two"
