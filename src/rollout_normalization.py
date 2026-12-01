@@ -3,5 +3,5 @@
 
 def display_label(value: str) -> str:
     """Collapse whitespace and normalize the label for lookup."""
-    words = value.split()
-    return " ".join(words).casefold()
+    words = [word.casefold() for word in value.split()]
+    return " ".join(words)
