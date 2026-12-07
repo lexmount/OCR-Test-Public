@@ -19,3 +19,5 @@ Use small pull requests to verify review dispatch, review comments, and the fina
 - This repository contains test material only.
 - Do not commit credentials, tokens, or private company code.
 - This initial README does not configure a webhook, workflow, or merge requirement.
+
+<!-- Public OCR Dispatch smoke test after Actions event policy update. -->
